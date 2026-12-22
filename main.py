@@ -1,8 +1,9 @@
 """One line: the Christmas tree's complaint on Christmas morning.
 
-Second editing pass: draft verb "kept the leaning star" -> "propped the
-leaning star" (physical tree labour, sharper); kept the contraction
-"I've" for tired spoken voice. Final line is 165 characters (gate 1-200).
+Second editing pass: draft verb "kept the leaning star" -> "propped
+the leaning star" (physical tree labour, sharper); kept the
+contraction "I've" for tired spoken voice. Final line is 165
+characters (gate 1-200). Winner candidate 25, see CANDIDATES.md.
 """
 import os
 
