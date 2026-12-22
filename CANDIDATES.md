@@ -1,12 +1,15 @@
 # Candidates — The Christmas Tree's Complaint on Christmas Morning
 
-Skill: copywriter (25 candidates, winners hide in 15-25, clarity over cleverness,
-5-pass edit) + eval-frameworks (criterion-sliced head-to-head, never aggregate-only).
-Why: one-liner judged on tree voice + concrete grievance + late twist.
+Why+skill: one-liner dinilai premis suara pohon Natal + twist konkret.
+Skill copywriter (25 candidates, winners hide in 15-25, clarity over
+cleverness, 5-pass edit) + eval-frameworks (criterion-sliced
+head-to-head gate, never aggregate-only). Both SKILL.md read fully,
+methodology only, no skill scripts run.
 
-Criteria order: (1) tree itself, Christmas morning, complaining about ornaments/
-lights/star; (2) tired-tree voice; (3) one concrete grievance; (4) calm build,
-twist in last words; (5) freshness/restraint, family-friendly, no cliche.
+Criteria order: (1) tree itself on Christmas morning complaining about
+ornaments/lights/star; (2) tired-tree voice; (3) one concrete
+grievance; (4) calm build, twist in last words; (5) freshness,
+family-friendly, no cliche, don't explain the joke.
 
 1. I am tired of holding ornaments and lights all night.
 2. Nobody watered me, but everyone wants a photo.
@@ -36,23 +39,23 @@ twist in last words; (5) freshness/restraint, family-friendly, no cliche.
 
 ## Criterion-sliced head-to-head (finalists 14, 20, 22, 24, 25)
 
-- Criterion 1 (tree/morning/ornaments-lights-star): 24 and 25 name angel
-  (ornament), lights, star, and 6 a.m.; 14 lacks lights, 20 lacks morning.
-- Criterion 2 (tired voice): 25's "Since Dec 1" gives weeks of weariness,
-  not just one night; 24 is close but shorter grievance.
-- Criterion 3 (specificity): 25 stacks Dec 1 + Grandma's heavy angel +
-  hot lights + leaning star; most concrete of the set.
-- Criterion 4 (timing): both 24/25 land the twist in the last words,
-  "who never got past the roof" — Santa credited without entering.
-- Criterion 5 (freshness): no pine/needle cliche, no explained joke.
+- C1 tree/morning/ornaments-lights-star: 24 and 25 name angel
+  (ornament), lights, star and 6 a.m.; 14 lacks lights, 20 lacks
+  morning.
+- C2 tired voice: 25's "Since Dec 1" gives weeks of weariness, not
+  just one night; 24 close but shorter grievance.
+- C3 specificity: 25 stacks Dec 1 + Grandma's heavy angel + hot
+  lights + leaning star; most concrete of the set.
+- C4 timing: 24/25 land the twist in the last words, "who never got
+  past the roof" — Santa credited without entering.
+- C5 freshness: no pine/needle cliche, joke not explained.
 
-Winner: 25. Runner-up: 24 (the earlier pushed line). 25 beats 24 on
-criteria 2-3 (duration + hot lights) and ties on 1, 4, 5.
+Winner: 25. Runner-up: 24. 25 beats 24 on C2-C3, ties C1/C4/C5.
 
 ## Second editing pass (genuine revision)
 
-Draft 25 verb "kept the leaning star" reads flat; "propped" is physical
-tree labour and sharper. Also checked "I've" vs "I have": contraction
+Draft 25 verb "kept the leaning star" reads flat; "propped" is
+physical tree labour and sharper. "I've" vs "I have": contraction
 keeps tired spoken voice. Revised final (165 chars, gate 1-200):
 
 Since Dec 1 I've held Grandma's heavy angel, blinked through hot lights, and propped the leaning star; at 6 a.m. the kids thanked Santa, who never got past the roof.
